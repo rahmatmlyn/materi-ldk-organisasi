@@ -45,7 +45,7 @@ function drawMap(svg, cells, outline, labelFn, cls){
   const keys = Object.keys(cells).sort();
   keys.forEach((k,i)=>{
     const p=document.createElementNS(SVGNS,"path");
-    p.setAttribute("d",cells[k].d); p.setAttribute("class","cell t"+(i%3+1)+(cls?cls(k):""));
+    p.setAttribute("d",cells[k].d); p.setAttribute("class","cell t"+(cells[k].t||i%3+1)+(cls?cls(k):""));
     p.setAttribute("tabindex","0"); p.setAttribute("role","button"); p.dataset.k=k;
     p.setAttribute("aria-label",labelFn(k).aria);
     svg.appendChild(p);
@@ -55,7 +55,7 @@ function drawMap(svg, cells, outline, labelFn, cls){
   keys.forEach(k=>{
     const L=labelFn(k);
     const t=document.createElementNS(SVGNS,"text"); t.setAttribute("x",cells[k].lx); t.setAttribute("y",cells[k].ly-(L.sub?8:0));
-    t.setAttribute("class","lbl"); t.dataset.k=k; t.textContent=L.main; svg.appendChild(t);
+    t.setAttribute("class","lbl"+(cells[k].n?" narrow":"")); t.dataset.k=k; t.textContent=L.main; svg.appendChild(t);
     if(L.sub){const s=document.createElementNS(SVGNS,"text"); s.setAttribute("x",cells[k].lx); s.setAttribute("y",cells[k].ly+14); s.setAttribute("class","lbl small"); s.dataset.k=k; s.textContent=L.sub; svg.appendChild(s);}
   });
 }

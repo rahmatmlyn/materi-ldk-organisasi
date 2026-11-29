@@ -135,6 +135,7 @@ details.rt li span{color:var(--muted);font-variant-numeric:tabular-nums;margin-r
 .outline{fill:none;stroke:var(--daun);stroke-width:3}
 .ring{fill:none;stroke:var(--merah);stroke-width:4;stroke-linejoin:round;pointer-events:none}
 .lbl{font-family:var(--font);font-weight:800;font-size:19px;fill:var(--ink);pointer-events:none;text-anchor:middle;dominant-baseline:middle}
+.lbl.narrow{font-size:15px}
 .lbl.small{font-size:12px;font-weight:600;fill:var(--muted)}
 .lbl.on{fill:var(--merah-ink)}
 .map-note{font-size:13px;color:var(--muted);margin:10px 4px 0}

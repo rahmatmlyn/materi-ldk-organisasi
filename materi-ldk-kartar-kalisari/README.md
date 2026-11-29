@@ -73,5 +73,5 @@ Setiap kali ada perubahan yang di-push ke GitHub, Vercel akan memperbarui situs 
 
 - Materi umum, lambang Karang Taruna (`assets/img/logo-karang-taruna.png`), dan lirik Mars Karang Taruna (ciptaan Gunadi Said): slide materi Karang Taruna.
 - Ketua RW dan RT: Data RT dan RW Tahun 2025, Kelurahan Kalisari.
-- Batas wilayah dan bentuk peta: situs resmi Kelurahan Kalisari (timur.jakarta.go.id).
-- Pembagian RW di peta Kalisari masih perkiraan sampai peta batas RW resmi tersedia.
+- Batas wilayah dan peta Pasar Rebo: situs resmi Kelurahan Kalisari (timur.jakarta.go.id).
+- Batas RW di peta Kalisari: peta Jakarta Satu (jakartasatu.jakarta.go.id). Sisi paling barat RW 04 dan RW 07 diperkirakan karena terpotong di tangkapan layar.

@@ -1,6 +1,6 @@
 # Materi LDK Karang Taruna Kelurahan Kalisari
 
-Web interaktif materi Latihan Dasar Kepemimpinan (LDK) Karang Taruna Kelurahan Kalisari, Kecamatan Pasar Rebo, Jakarta Timur.
+Web interaktif materi Latihan Dasar Keorganisasian (LDK) Karang Taruna Kelurahan Kalisari, Kecamatan Pasar Rebo, Jakarta Timur.
 
 Isi: pengertian, sejarah, tujuan dan fungsi, makna lambang, dasar hukum, peta Karang Taruna se-Pasar Rebo, peta RW Kalisari beserta pemangku kepentingannya, dan kuis.
 
